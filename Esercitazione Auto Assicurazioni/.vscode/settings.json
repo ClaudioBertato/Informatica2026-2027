@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "c1",
+            "database": "${workspaceFolder:Esercitazione Auto Assicurazioni}/EsercitazioneAuto.db"
+        }
+    ]
+}
